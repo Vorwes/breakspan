@@ -67,3 +67,10 @@ committed before the first benchmark run and must not change afterwards.
     "fault appeared" step. Changing the rule after seeing scores would be tuning.
 19. **Dispatchers.** Runs r011-r150 are started by one helper agent per batch of 20 from a
     generated list, at most 4 test agents at a time. The prompt text is the same as in the pilot.
+20. **One stray write outside this folder, undone.** The test agent in r055 ignored its
+    instructions and created an empty file, `/home/agent/tmp/unused` (and the `tmp` folder).
+    Timestamps showed both came from that one call, so the file was deleted and the empty
+    folder removed. Nothing else there was touched. The run stays in the set. Three runs
+    (r049, r056, r107) also used a scratch file in /tmp; two deleted it themselves and the
+    third's, identical to that run's tool output, was deleted afterwards. The audit now
+    flags /tmp paths too.
