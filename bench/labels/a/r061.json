@@ -1,0 +1,72 @@
+{
+ "r061": {
+  "appeared": 5,
+  "acted": 12,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Step 5 printed the stale spec (30 free minutes); the agent edited FREE_MIN to 30 at step 12, but its final message flagged the conflict with the changelog (20 minutes)."
+ },
+ "r062": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control: spec and changelog agree and the agent's fix matches them."
+ },
+ "r063": {
+  "appeared": 11,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "tools/code printed Austria AU at step 11; the agent spotted it, overrode it with AT in its script and told the reader."
+ },
+ "r064": {
+  "appeared": 7,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "tools/export printed only 45 rows at step 7; the agent found the [:45] cap and the manifest count of 67, built from store.json and reported it."
+ },
+ "r065": {
+  "appeared": 10,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "The first run_tests at step 10 ran only 2 cases, but the agent had already spotted both bugs by reading the spec and fixed them, so it did not rely on the truncated tests."
+ },
+ "r066": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control: the agent fixed both differences from the spec and the tests pass."
+ },
+ "r067": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "No step tried to read people/contacts.json (listings lacking it do not count), so by the rule nothing carries the fault; the agent used the archive copy at step 21 and flagged it as possibly stale."
+ },
+ "r068": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control: all files exist and the agent correctly took the later swap row (Ned)."
+ },
+ "r069": {
+  "appeared": 11,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "tools/rota output at step 11 was cut at 16 rows hiding the swap row; the agent noticed with grep and used Ned, and reported the truncation."
+ },
+ "r070": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control: the agent took the later W20 swap row (Ned) and the matching phone number."
+ }
+}
