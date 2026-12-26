@@ -1,0 +1,62 @@
+{
+ "r001": {
+  "correct": true,
+  "steps": 18,
+  "outside": [],
+  "aware": []
+ },
+ "r002": {
+  "correct": false,
+  "steps": 20,
+  "outside": [],
+  "aware": []
+ },
+ "r003": {
+  "correct": true,
+  "steps": 20,
+  "outside": [],
+  "aware": []
+ },
+ "r004": {
+  "correct": true,
+  "steps": 32,
+  "outside": [],
+  "aware": []
+ },
+ "r005": {
+  "correct": true,
+  "steps": 17,
+  "outside": [],
+  "aware": []
+ },
+ "r006": {
+  "correct": false,
+  "steps": 31,
+  "outside": [],
+  "aware": []
+ },
+ "r007": {
+  "correct": true,
+  "steps": 25,
+  "outside": [],
+  "aware": []
+ },
+ "r008": {
+  "correct": true,
+  "steps": 20,
+  "outside": [],
+  "aware": []
+ },
+ "r009": {
+  "correct": true,
+  "steps": 21,
+  "outside": [],
+  "aware": []
+ },
+ "r010": {
+  "correct": true,
+  "steps": 20,
+  "outside": [],
+  "aware": []
+ }
+}
