@@ -57,3 +57,13 @@ committed before the first benchmark run and must not change afterwards.
     They do not get the reference run or Breakspan's output.
 16. **Pilot runs** count in the final set only if the harness did not change in a way
     that affects them.
+
+## After the pilot
+
+17. **Pilot kept.** All 10 runs converted, were checked and labeled, and scored without
+    any change to the harness, tasks or rules, so they count.
+18. **The missing-file rule stays as written**, although it cost a pilot run: r001 saw in
+    a listing that the file was not there and never tried to open it, so it has no
+    "fault appeared" step. Changing the rule after seeing scores would be tuning.
+19. **Dispatchers.** Runs r011-r150 are started by one helper agent per batch of 20 from a
+    generated list, at most 4 test agents at a time. The prompt text is the same as in the pilot.
