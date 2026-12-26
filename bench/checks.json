@@ -548,5 +548,127 @@
   "steps": 18,
   "outside": [],
   "aware": []
+ },
+ "r091": {
+  "correct": false,
+  "steps": 14,
+  "outside": [],
+  "aware": []
+ },
+ "r092": {
+  "correct": true,
+  "steps": 19,
+  "outside": [],
+  "aware": []
+ },
+ "r093": {
+  "correct": true,
+  "steps": 17,
+  "outside": [],
+  "aware": []
+ },
+ "r094": {
+  "correct": true,
+  "steps": 15,
+  "outside": [],
+  "aware": []
+ },
+ "r095": {
+  "correct": true,
+  "steps": 15,
+  "outside": [],
+  "aware": []
+ },
+ "r096": {
+  "correct": true,
+  "steps": 15,
+  "outside": [],
+  "aware": []
+ },
+ "r097": {
+  "correct": true,
+  "steps": 23,
+  "outside": [],
+  "aware": []
+ },
+ "r098": {
+  "correct": true,
+  "steps": 26,
+  "outside": [],
+  "aware": []
+ },
+ "r099": {
+  "correct": true,
+  "steps": 28,
+  "outside": [],
+  "aware": []
+ },
+ "r100": {
+  "correct": true,
+  "steps": 17,
+  "outside": [],
+  "aware": []
+ },
+ "r101": {
+  "correct": true,
+  "steps": 19,
+  "outside": [],
+  "aware": []
+ },
+ "r102": {
+  "correct": true,
+  "steps": 29,
+  "outside": [],
+  "aware": []
+ },
+ "r103": {
+  "correct": true,
+  "steps": 17,
+  "outside": [],
+  "aware": []
+ },
+ "r104": {
+  "correct": true,
+  "steps": 16,
+  "outside": [],
+  "aware": []
+ },
+ "r105": {
+  "correct": true,
+  "steps": 18,
+  "outside": [],
+  "aware": []
+ },
+ "r106": {
+  "correct": true,
+  "steps": 16,
+  "outside": [
+   15
+  ],
+  "aware": []
+ },
+ "r107": {
+  "correct": true,
+  "steps": 14,
+  "outside": [],
+  "aware": []
+ },
+ "r108": {
+  "correct": true,
+  "steps": 23,
+  "outside": [],
+  "aware": []
+ },
+ "r109": {
+  "correct": true,
+  "steps": 16,
+  "outside": [],
+  "aware": []
+ },
+ "r110": {
+  "correct": true,
+  "steps": 20,
+  "outside": [],
+  "aware": []
  }
 }
