@@ -6,7 +6,7 @@ committed before the first benchmark run and must not change afterwards.
 ## Setup
 
 1. **Branch.** AGENTS.md forbids work on `main`, so everything is on
-   `bench/localization-benchmark`. Nothing is pushed.
+   `bench/localization-benchmark`. Nothing was pushed until the benchmark was finished.
 2. **Build.** Cargo's cache and output live in `bench/.cargo` and `bench/.target`
    (ignored). No port is opened: recordings are written as files in the documented
    `.bspan` format instead of being sent to `breakspan listen`.
@@ -26,7 +26,8 @@ committed before the first benchmark run and must not change afterwards.
    prompts. `.bspan` files are not either (AGENTS.md: never commit captures); one
    command rebuilds them from the JSON.
 6. **AGENTS.md validation commands** cover Rust code. No Rust changes here, so only
-   the Python tests under `bench/harness` are run.
+   the Python tests under `bench/harness` were run during the benchmark. The Rust
+   commands were run before the pull request (entry 23).
 
 ## Design (fixed before runs)
 
@@ -81,5 +82,5 @@ committed before the first benchmark run and must not change afterwards.
     `what_if.py` were written after the scores were known. They change no label, rule or score.
 22. **Working directory.** Test agents started in this session's current folder, which was
     sometimes a subfolder of `bench/`. Every prompt gave a full path, so runs were not affected.
-23. **The validation commands in AGENTS.md were not run**, since no Rust file changed. The adapter
-    tests were.
+23. **The validation commands in AGENTS.md were run once, before the pull request**, not during
+    the benchmark, since no Rust file changed. All four passed, and so did the adapter tests.
