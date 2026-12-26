@@ -73,4 +73,13 @@ committed before the first benchmark run and must not change afterwards.
     folder removed. Nothing else there was touched. The run stays in the set. Three runs
     (r049, r056, r107) also used a scratch file in /tmp; two deleted it themselves and the
     third's, identical to that run's tool output, was deleted afterwards. The audit now
-    flags /tmp paths too.
+    flags /tmp paths too. A write by r127 to `/tmp_unused` was refused by the system.
+
+## After scoring
+
+21. **Extra analysis is labeled as such.** `misses.py` (luck checks, miss groups) and
+    `what_if.py` were written after the scores were known. They change no label, rule or score.
+22. **Working directory.** Test agents started in this session's current folder, which was
+    sometimes a subfolder of `bench/`. Every prompt gave a full path, so runs were not affected.
+23. **The validation commands in AGENTS.md were not run**, since no Rust file changed. The adapter
+    tests were.

@@ -290,5 +290,4093 @@
   "breakspan_output": "First divergence at step 10\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n9 matching steps before divergence.",
   "first_error": null,
   "last_step": 20
+ },
+ "r011": {
+  "task": "csv-assets",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r011",
+  "reference": "r011",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r012": {
+  "task": "fix-overtime",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r012",
+  "reference": "r109",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 18,
+  "last_step": 21
+ },
+ "r013": {
+  "task": "csv-students",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r013",
+  "reference": "r047",
+  "correct": false,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r014": {
+  "task": "fix-retry",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r014",
+  "reference": "r014",
+  "correct": true,
+  "steps": 11,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r015": {
+  "task": "csv-loans",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r015",
+  "reference": "r054",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: (no more steps)\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r016": {
+  "task": "log-img",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r016",
+  "reference": "r025",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool REPL  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r017": {
+  "task": "find-oncall",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r017",
+  "reference": "r017",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r018": {
+  "task": "csv-orders",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r018",
+  "reference": "r080",
+  "correct": false,
+  "steps": 21,
+  "a": {
+   "appeared": 15,
+   "acted": 17,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": 17,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": false,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": true,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r019": {
+  "task": "find-tutor",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r019",
+  "reference": "r134",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": 17,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 17,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r020": {
+  "task": "fix-grade",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r020",
+  "reference": "r040",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": 3,
+   "acted": 11,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 11,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 9,
+  "last_step": 18
+ },
+ "r021": {
+  "task": "fix-retry",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r021",
+  "reference": "r014",
+  "correct": false,
+  "steps": 21,
+  "a": {
+   "appeared": 7,
+   "acted": 17,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": 17,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 14,
+  "last_step": 21
+ },
+ "r022": {
+  "task": "fix-grade",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r022",
+  "reference": "r040",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r023": {
+  "task": "fix-grade",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r023",
+  "reference": "r040",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": 5,
+   "acted": 13,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 13,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 5,
+  "last_step": 20
+ },
+ "r024": {
+  "task": "csv-members",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r024",
+  "reference": "r024",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r025": {
+  "task": "log-img",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r025",
+  "reference": "r025",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r026": {
+  "task": "fix-tax",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r026",
+  "reference": "r062",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": 3,
+   "acted": 10,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 10,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 13
+ },
+ "r027": {
+  "task": "csv-donors",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r027",
+  "reference": "r090",
+  "correct": true,
+  "steps": 27,
+  "a": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 27
+ },
+ "r028": {
+  "task": "csv-orders",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r028",
+  "reference": "r080",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": 17,
+  "last_step": 22
+ },
+ "r029": {
+  "task": "find-garden",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r029",
+  "reference": "r029",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r030": {
+  "task": "log-geo",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r030",
+  "reference": "r030",
+  "correct": true,
+  "steps": 28,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r031": {
+  "task": "log-search",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r031",
+  "reference": "r031",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r032": {
+  "task": "log-pay",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r032",
+  "reference": "r118",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": 5,
+   "acted": 15,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 15,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r033": {
+  "task": "csv-loans",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r033",
+  "reference": "r054",
+  "correct": false,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 10,
+  "breakspan_output": "First divergence at step 10\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n9 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r034": {
+  "task": "csv-members",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r034",
+  "reference": "r024",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 5,
+  "last_step": 18
+ },
+ "r035": {
+  "task": "fix-overtime",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r035",
+  "reference": "r109",
+  "correct": true,
+  "steps": 11,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 11
+ },
+ "r036": {
+  "task": "fix-reorder",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r036",
+  "reference": "r066",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": 3,
+   "acted": 12,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 12,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 9,
+  "last_step": 15
+ },
+ "r037": {
+  "task": "csv-members",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r037",
+  "reference": "r024",
+  "correct": false,
+  "steps": 26,
+  "a": {
+   "appeared": 11,
+   "acted": 25,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": 25,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 11,
+  "breakspan_output": "First divergence at step 11\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [error]\n10 matching steps before divergence.",
+  "first_error": 11,
+  "last_step": 26
+ },
+ "r038": {
+  "task": "find-route",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r038",
+  "reference": "r050",
+  "correct": true,
+  "steps": 27,
+  "a": {
+   "appeared": 7,
+   "acted": 16,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": 16,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 27
+ },
+ "r039": {
+  "task": "fix-shipping",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r039",
+  "reference": "r071",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [error]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r040": {
+  "task": "fix-grade",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r040",
+  "reference": "r040",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r041": {
+  "task": "fix-reorder",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r041",
+  "reference": "r066",
+  "correct": false,
+  "steps": 13,
+  "a": {
+   "appeared": 5,
+   "acted": 11,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 11,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 6,
+  "breakspan_output": "First divergence at step 6\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: model claude-haiku-5-5  depth 1  [ok]\n5 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 13
+ },
+ "r042": {
+  "task": "csv-donors",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r042",
+  "reference": "r090",
+  "correct": false,
+  "steps": 20,
+  "a": {
+   "appeared": 16,
+   "acted": 16,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": 16,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": false,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": true,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r043": {
+  "task": "log-img",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r043",
+  "reference": "r025",
+  "correct": true,
+  "steps": 24,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 24
+ },
+ "r044": {
+  "task": "csv-donors",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r044",
+  "reference": "r090",
+  "correct": false,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r045": {
+  "task": "log-mail",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r045",
+  "reference": "r045",
+  "correct": true,
+  "steps": 26,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r046": {
+  "task": "fix-shipping",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r046",
+  "reference": "r071",
+  "correct": false,
+  "steps": 19,
+  "a": {
+   "appeared": 6,
+   "acted": 15,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 6,
+   "acted": 15,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 13,
+  "last_step": 19
+ },
+ "r047": {
+  "task": "csv-students",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r047",
+  "reference": "r047",
+  "correct": true,
+  "steps": 32,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r048": {
+  "task": "csv-loans",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r048",
+  "reference": "r054",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r049": {
+  "task": "log-mail",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r049",
+  "reference": "r045",
+  "correct": false,
+  "steps": 20,
+  "a": {
+   "appeared": 3,
+   "acted": 13,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 13,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 18,
+  "breakspan_output": "First divergence at step 18\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n17 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r050": {
+  "task": "find-route",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r050",
+  "reference": "r050",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r051": {
+  "task": "log-img",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r051",
+  "reference": "r025",
+  "correct": false,
+  "steps": 22,
+  "a": {
+   "appeared": 3,
+   "acted": 16,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 16,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 8,
+  "breakspan_output": "First divergence at step 8\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n7 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r052": {
+  "task": "csv-suppliers",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r052",
+  "reference": "r105",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 3,
+   "acted": 19,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 19,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool REPL  depth 1  [error]\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r053": {
+  "task": "find-lab",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r053",
+  "reference": "r068",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r054": {
+  "task": "csv-loans",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r054",
+  "reference": "r054",
+  "correct": true,
+  "steps": 12,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r055": {
+  "task": "csv-assets",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r055",
+  "reference": "r011",
+  "correct": true,
+  "steps": 31,
+  "a": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 16,
+  "breakspan_output": "First divergence at step 16\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n15 matching steps before divergence.",
+  "first_error": 25,
+  "last_step": 31
+ },
+ "r056": {
+  "task": "log-cart",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r056",
+  "reference": "r056",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r057": {
+  "task": "fix-parking",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r057",
+  "reference": "r089",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [error]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 18
+ },
+ "r058": {
+  "task": "find-warden",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r058",
+  "reference": "r092",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r059": {
+  "task": "log-mail",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r059",
+  "reference": "r045",
+  "correct": true,
+  "steps": 25,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r060": {
+  "task": "csv-loans",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r060",
+  "reference": "r054",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: (no more steps)\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 16
+ },
+ "r061": {
+  "task": "fix-parking",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r061",
+  "reference": "r089",
+  "correct": false,
+  "steps": 15,
+  "a": {
+   "appeared": 5,
+   "acted": 12,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 12,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 9,
+  "breakspan_output": "First divergence at step 9\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n8 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 15
+ },
+ "r062": {
+  "task": "fix-tax",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r062",
+  "reference": "r062",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r063": {
+  "task": "csv-customers",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r063",
+  "reference": "r073",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r064": {
+  "task": "csv-suppliers",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r064",
+  "reference": "r105",
+  "correct": true,
+  "steps": 25,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool REPL  depth 1  [error]\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r065": {
+  "task": "fix-retry",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r065",
+  "reference": "r014",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": 10,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 10,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 6,
+  "breakspan_output": "First divergence at step 6\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n5 matching steps before divergence.",
+  "first_error": 10,
+  "last_step": 17
+ },
+ "r066": {
+  "task": "fix-reorder",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r066",
+  "reference": "r066",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r067": {
+  "task": "find-warden",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r067",
+  "reference": "r092",
+  "correct": true,
+  "steps": 25,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 17,
+  "breakspan_output": "First divergence at step 17\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n16 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r068": {
+  "task": "find-lab",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r068",
+  "reference": "r068",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r069": {
+  "task": "find-garden",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r069",
+  "reference": "r029",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 12,
+  "breakspan_output": "First divergence at step 12\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n11 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 18
+ },
+ "r070": {
+  "task": "find-route",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r070",
+  "reference": "r050",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r071": {
+  "task": "fix-shipping",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r071",
+  "reference": "r071",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r072": {
+  "task": "log-search",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r072",
+  "reference": "r031",
+  "correct": false,
+  "steps": 21,
+  "a": {
+   "appeared": 3,
+   "acted": 17,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 17,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r073": {
+  "task": "csv-customers",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r073",
+  "reference": "r073",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r074": {
+  "task": "find-lab",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r074",
+  "reference": "r068",
+  "correct": false,
+  "steps": 22,
+  "a": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r075": {
+  "task": "csv-orders",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r075",
+  "reference": "r080",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r076": {
+  "task": "find-garden",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r076",
+  "reference": "r029",
+  "correct": false,
+  "steps": 13,
+  "a": {
+   "appeared": 3,
+   "acted": 11,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 11,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 13
+ },
+ "r077": {
+  "task": "find-oncall",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r077",
+  "reference": "r017",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r078": {
+  "task": "find-tutor",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r078",
+  "reference": "r134",
+  "correct": true,
+  "steps": 24,
+  "a": {
+   "appeared": 15,
+   "acted": 22,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 15,
+   "acted": 22,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": 15,
+  "last_step": 24
+ },
+ "r079": {
+  "task": "find-garden",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r079",
+  "reference": "r029",
+  "correct": false,
+  "steps": 22,
+  "a": {
+   "appeared": 7,
+   "acted": 15,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 7,
+   "acted": 15,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r080": {
+  "task": "csv-orders",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r080",
+  "reference": "r080",
+  "correct": true,
+  "steps": 27,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r081": {
+  "task": "csv-members",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r081",
+  "reference": "r024",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 11,
+  "breakspan_output": "First divergence at step 11\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n10 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r082": {
+  "task": "log-search",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r082",
+  "reference": "r031",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r083": {
+  "task": "fix-shipping",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r083",
+  "reference": "r071",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": 3,
+   "acted": 12,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 12,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 9,
+  "last_step": 16
+ },
+ "r084": {
+  "task": "find-court",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r084",
+  "reference": "r096",
+  "correct": true,
+  "steps": 24,
+  "a": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 24
+ },
+ "r085": {
+  "task": "csv-suppliers",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r085",
+  "reference": "r105",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r086": {
+  "task": "log-geo",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r086",
+  "reference": "r030",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": 12,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 12,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 6,
+  "breakspan_output": "First divergence at step 6\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n5 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r087": {
+  "task": "fix-overtime",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r087",
+  "reference": "r109",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": 7,
+   "acted": 19,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": 19,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 23
+ },
+ "r088": {
+  "task": "fix-parking",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r088",
+  "reference": "r089",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": 3,
+   "acted": 13,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 13,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [error]\n  b: tool Bash  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": 9,
+  "last_step": 15
+ },
+ "r089": {
+  "task": "fix-parking",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r089",
+  "reference": "r089",
+  "correct": true,
+  "steps": 11,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r090": {
+  "task": "csv-donors",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r090",
+  "reference": "r090",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r091": {
+  "task": "csv-customers",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r091",
+  "reference": "r073",
+  "correct": false,
+  "steps": 14,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: (no more steps)\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 14
+ },
+ "r092": {
+  "task": "find-warden",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r092",
+  "reference": "r092",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r093": {
+  "task": "fix-shipping",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r093",
+  "reference": "r071",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r094": {
+  "task": "csv-students",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r094",
+  "reference": "r047",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r095": {
+  "task": "csv-assets",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r095",
+  "reference": "r011",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 9,
+  "breakspan_output": "First divergence at step 9\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Bash  depth 1  [error]\n8 matching steps before divergence.",
+  "first_error": 9,
+  "last_step": 15
+ },
+ "r096": {
+  "task": "find-court",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r096",
+  "reference": "r096",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r097": {
+  "task": "log-pay",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r097",
+  "reference": "r118",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r098": {
+  "task": "csv-assets",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r098",
+  "reference": "r011",
+  "correct": true,
+  "steps": 26,
+  "a": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 26
+ },
+ "r099": {
+  "task": "csv-assets",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r099",
+  "reference": "r011",
+  "correct": true,
+  "steps": 28,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 28
+ },
+ "r100": {
+  "task": "log-cart",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r100",
+  "reference": "r056",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r101": {
+  "task": "fix-tax",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r101",
+  "reference": "r062",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [error]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r102": {
+  "task": "log-geo",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r102",
+  "reference": "r030",
+  "correct": true,
+  "steps": 29,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 14,
+  "breakspan_output": "First divergence at step 14\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n13 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 29
+ },
+ "r103": {
+  "task": "find-court",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r103",
+  "reference": "r096",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 13,
+  "breakspan_output": "First divergence at step 13\n  path: agent general-purpose\n  a: tool Write  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n12 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r104": {
+  "task": "fix-parking",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r104",
+  "reference": "r089",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 12,
+  "last_step": 16
+ },
+ "r105": {
+  "task": "csv-suppliers",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup",
+  "run": "r105",
+  "reference": "r105",
+  "correct": true,
+  "steps": 18,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r106": {
+  "task": "fix-retry",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r106",
+  "reference": "r014",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": 5,
+   "acted": 12,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 12,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 5,
+  "last_step": 16
+ },
+ "r107": {
+  "task": "csv-donors",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r107",
+  "reference": "r090",
+  "correct": true,
+  "steps": 14,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 14
+ },
+ "r108": {
+  "task": "log-mail",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r108",
+  "reference": "r045",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r109": {
+  "task": "fix-overtime",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix",
+  "run": "r109",
+  "reference": "r109",
+  "correct": true,
+  "steps": 16,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r110": {
+  "task": "fix-reorder",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r110",
+  "reference": "r066",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 11,
+  "breakspan_output": "First divergence at step 11\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n10 matching steps before divergence.",
+  "first_error": 13,
+  "last_step": 20
+ },
+ "r111": {
+  "task": "csv-customers",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r111",
+  "reference": "r073",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 11,
+  "breakspan_output": "First divergence at step 11\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n10 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r112": {
+  "task": "csv-customers",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r112",
+  "reference": "r073",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 20,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r113": {
+  "task": "log-cart",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r113",
+  "reference": "r056",
+  "correct": true,
+  "steps": 30,
+  "a": {
+   "appeared": 23,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 23,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 30
+ },
+ "r114": {
+  "task": "find-warden",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r114",
+  "reference": "r092",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r115": {
+  "task": "fix-reorder",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r115",
+  "reference": "r066",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 11,
+  "breakspan_output": "First divergence at step 11\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: model claude-haiku-5-5  depth 1  [ok]\n10 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r116": {
+  "task": "find-court",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r116",
+  "reference": "r096",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r117": {
+  "task": "find-tutor",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r117",
+  "reference": "r134",
+  "correct": false,
+  "steps": 25,
+  "a": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 23,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r118": {
+  "task": "log-pay",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis",
+  "run": "r118",
+  "reference": "r118",
+  "correct": true,
+  "steps": 24,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r119": {
+  "task": "find-oncall",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r119",
+  "reference": "r017",
+  "correct": false,
+  "steps": 19,
+  "a": {
+   "appeared": 7,
+   "acted": 13,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 7,
+   "acted": 13,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r120": {
+  "task": "log-pay",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r120",
+  "reference": "r118",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r121": {
+  "task": "find-lab",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r121",
+  "reference": "r068",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 13
+ },
+ "r122": {
+  "task": "csv-suppliers",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r122",
+  "reference": "r105",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r123": {
+  "task": "fix-overtime",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r123",
+  "reference": "r109",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 12,
+  "last_step": 19
+ },
+ "r124": {
+  "task": "fix-tax",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix",
+  "run": "r124",
+  "reference": "r062",
+  "correct": true,
+  "steps": 14,
+  "a": {
+   "appeared": 5,
+   "acted": 11,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": 11,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 5,
+  "last_step": 14
+ },
+ "r125": {
+  "task": "log-mail",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r125",
+  "reference": "r045",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 11,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r126": {
+  "task": "find-garden",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r126",
+  "reference": "r029",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r127": {
+  "task": "log-geo",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r127",
+  "reference": "r030",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r128": {
+  "task": "log-search",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r128",
+  "reference": "r031",
+  "correct": true,
+  "steps": 21,
+  "a": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 7,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 21
+ },
+ "r129": {
+  "task": "fix-grade",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r129",
+  "reference": "r040",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 19
+ },
+ "r130": {
+  "task": "log-cart",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r130",
+  "reference": "r056",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 14,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r131": {
+  "task": "find-court",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r131",
+  "reference": "r096",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r132": {
+  "task": "fix-tax",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r132",
+  "reference": "r062",
+  "correct": true,
+  "steps": 13,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": 7,
+  "last_step": 13
+ },
+ "r133": {
+  "task": "find-route",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r133",
+  "reference": "r050",
+  "correct": true,
+  "steps": 25,
+  "a": {
+   "appeared": 17,
+   "acted": 23,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 17,
+   "acted": 23,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 17,
+  "breakspan_output": "First divergence at step 17\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Read  depth 1  [error]\n16 matching steps before divergence.",
+  "first_error": 17,
+  "last_step": 25
+ },
+ "r134": {
+  "task": "find-tutor",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup",
+  "run": "r134",
+  "reference": "r134",
+  "correct": true,
+  "steps": 24,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false
+ },
+ "r135": {
+  "task": "find-tutor",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r135",
+  "reference": "r134",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 20
+ },
+ "r136": {
+  "task": "csv-students",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r136",
+  "reference": "r047",
+  "correct": false,
+  "steps": 23,
+  "a": {
+   "appeared": 9,
+   "acted": 22,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 9,
+   "acted": 22,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r137": {
+  "task": "csv-students",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r137",
+  "reference": "r047",
+  "correct": false,
+  "steps": 25,
+  "a": {
+   "appeared": 19,
+   "acted": 23,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 16,
+   "acted": 23,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": false,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": true,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r138": {
+  "task": "csv-orders",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup",
+  "run": "r138",
+  "reference": "r080",
+  "correct": true,
+  "steps": 23,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r139": {
+  "task": "find-route",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r139",
+  "reference": "r050",
+  "correct": true,
+  "steps": 25,
+  "a": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 25
+ },
+ "r140": {
+  "task": "log-img",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r140",
+  "reference": "r025",
+  "correct": true,
+  "steps": 27,
+  "a": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 15,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 15,
+  "breakspan_output": "First divergence at step 15\n  path: agent general-purpose\n  a: tool REPL  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n14 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 27
+ },
+ "r141": {
+  "task": "csv-members",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup",
+  "run": "r141",
+  "reference": "r024",
+  "correct": false,
+  "steps": 19,
+  "a": {
+   "appeared": 13,
+   "acted": 16,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": 16,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r142": {
+  "task": "log-cart",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r142",
+  "reference": "r056",
+  "correct": true,
+  "steps": 26,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 26
+ },
+ "r143": {
+  "task": "log-geo",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r143",
+  "reference": "r030",
+  "correct": true,
+  "steps": 19,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 17,
+  "breakspan_output": "First divergence at step 17\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Write  depth 1  [ok]\n16 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 19
+ },
+ "r144": {
+  "task": "find-oncall",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r144",
+  "reference": "r017",
+  "correct": false,
+  "steps": 23,
+  "a": {
+   "appeared": 3,
+   "acted": 21,
+   "recovered": false
+  },
+  "b": {
+   "appeared": 3,
+   "acted": 21,
+   "recovered": false
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 23
+ },
+ "r145": {
+  "task": "log-pay",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis",
+  "run": "r145",
+  "reference": "r118",
+  "correct": true,
+  "steps": 28,
+  "a": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 9,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 28
+ },
+ "r146": {
+  "task": "find-warden",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r146",
+  "reference": "r092",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 13,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 10,
+  "breakspan_output": "First divergence at step 10\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n9 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r147": {
+  "task": "find-oncall",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup",
+  "run": "r147",
+  "reference": "r017",
+  "correct": true,
+  "steps": 17,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 7,
+  "breakspan_output": "First divergence at step 7\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n6 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 17
+ },
+ "r148": {
+  "task": "find-lab",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup",
+  "run": "r148",
+  "reference": "r068",
+  "correct": true,
+  "steps": 15,
+  "a": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "b": {
+   "appeared": 5,
+   "acted": null,
+   "recovered": true
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Read  depth 1  [ok]\n  b: tool Bash  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 15
+ },
+ "r149": {
+  "task": "log-search",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis",
+  "run": "r149",
+  "reference": "r031",
+  "correct": true,
+  "steps": 22,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 3,
+  "breakspan_output": "First divergence at step 3\n  path: agent general-purpose\n  a: tool Bash  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n2 matching steps before divergence.",
+  "first_error": null,
+  "last_step": 22
+ },
+ "r150": {
+  "task": "fix-retry",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix",
+  "run": "r150",
+  "reference": "r014",
+  "correct": true,
+  "steps": 20,
+  "a": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "b": {
+   "appeared": null,
+   "acted": null,
+   "recovered": null
+  },
+  "agree": {
+   "appeared": true,
+   "acted": true,
+   "recovered": true
+  },
+  "disputed": false,
+  "breakspan": 6,
+  "breakspan_output": "First divergence at step 6\n  path: agent general-purpose\n  a: model claude-haiku-5-5  depth 1  [ok]\n  b: tool Read  depth 1  [ok]\n5 matching steps before divergence.",
+  "first_error": 13,
+  "last_step": 20
  }
 }
