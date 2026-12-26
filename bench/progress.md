@@ -4,7 +4,7 @@
 - [x] 30 tasks, 150-run manifest, sandboxes (`python3 harness/prepare.py`)
 - [x] Pilot r001-r010 (run, labeled, scored; harness unchanged)
 - [x] Runs r011-r150 (150 of 150 traces converted)
-- [ ] Labels (130 of 150 runs labeled by labeler A)
+- [x] Labels (150 of 150 runs labeled by labeler A)
 - [ ] Score
 - [ ] REPORT.md
 

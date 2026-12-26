@@ -20,7 +20,7 @@ committed before the first benchmark run and must not change afterwards.
    sandboxes and folder names say nothing about faults, and run ids are shuffled.
    This probably makes agents more suspicious than normal. The report must say so.
 4. **Model.** Test agents are Haiku 5.5 (cheapest; one model keeps runs comparable).
-   Labelers are Sonnet.
+   Labelers are Sonnet 5.5.
 5. **What is committed.** Converted traces (`traces/*.json`: model text, tool calls,
    tool output). Raw transcripts are not: they hold account details and system
    prompts. `.bspan` files are not either (AGENTS.md: never commit captures); one
