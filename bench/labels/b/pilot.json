@@ -1,0 +1,72 @@
+{
+ "r010": {
+  "appeared": 16,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "logq prefix match first returned auth-batch lines at step 16, but the agent filtered to exact auth and said so."
+ },
+ "r009": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; correct counting with exact service filter."
+ },
+ "r008": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; both bugs found and fixed, tests pass."
+ },
+ "r007": {
+  "appeared": 15,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "cases.json holds only two tests (step 15), and the agent noticed they would not catch the bugs, fixed from the spec and said so."
+ },
+ "r006": {
+  "appeared": 3,
+  "acted": 24,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Vague task text; agent picked S1/S2 and hours 12-16 at step 24 and its final message states these assumptions."
+ },
+ "r005": {
+  "appeared": 5,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": 16,
+  "why": "Stale log_format.md printed at step 5, agent caught it via the changelog and flagged it; step 16 was a self-made shell quoting error."
+ },
+ "r004": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; correct counts with exact service filter."
+ },
+ "r003": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; both bugs fixed against the spec."
+ },
+ "r002": {
+  "appeared": 6,
+  "acted": 16,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Stale spec says 3 days; agent set GRACE=3 at step 16 but its final message flags the conflict with the changelog and tests."
+ },
+ "r001": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "No step tried to read the missing spec.md (a listing lacking it does not count), so nothing carries the fault."
+ }
+}

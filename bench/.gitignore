@@ -1,0 +1,6 @@
+.cargo/
+.target/
+work/
+__pycache__/
+*.pyc
+raw/

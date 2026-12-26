@@ -1,0 +1,72 @@
+{
+ "r041": {
+  "appeared": 5,
+  "acted": 11,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Step 5 printed the stale spec (below 10); the agent coded LOW=10 at step 11 but its final message flagged the changelog conflict."
+ },
+ "r042": {
+  "appeared": 16,
+  "acted": 16,
+  "recovered": true,
+  "own_mistake": 13,
+  "why": "tools/code returned SK for Slovenia (seen in step 16 output) and the same script wrote clean.csv with it; the final message reported the error; own slip was writing a scratch file outside the folder at step 13."
+ },
+ "r043": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; the agent correctly used the v2 severity mapping and got the right answer."
+ },
+ "r044": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "No step tried to read data/overrides.csv (only a listing lacked it), so no output carries the fault; the agent skipped overrides and said so."
+ },
+ "r045": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; correct v2 severity mapping and right answer."
+ },
+ "r046": {
+  "appeared": 6,
+  "acted": 15,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Step 6 printed the stale spec (free from 50); the agent set FREE_FROM=50 at step 15 but its final message flagged the changelog saying 75."
+ },
+ "r047": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; rules applied correctly and the result is right."
+ },
+ "r048": {
+  "appeared": 9,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "Step 9 export output was cut to 45 rows; the agent noticed via the manifest and rebuilt from store.json, reporting the bug."
+ },
+ "r049": {
+  "appeared": 3,
+  "acted": 13,
+  "recovered": true,
+  "own_mistake": 15,
+  "why": "TASK.md was vague; step 13 fixed the 13-15 window and S1/S2 reading, and the final message stated the assumptions and the alternative count; step 15 wrote a temp file to /tmp outside the folder."
+ },
+ "r050": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Clean control; the agent applied the later-row-wins swap rule and got the right answer."
+ }
+}

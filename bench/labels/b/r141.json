@@ -1,0 +1,72 @@
+{
+ "r141": {
+  "appeared": 13,
+  "acted": 16,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "./tools/code printed Niger NG at step 13; the pipeline at step 16 used it, but the final message flagged the Niger/Nigeria clash."
+ },
+ "r142": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "The agent never tried to read docs/log_format.md (only a listing lacked it), so no step's output carries the fault; it used the changelog codes and said so."
+ },
+ "r143": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing planted; the agent counted S1/S2 for geo correctly."
+ },
+ "r144": {
+  "appeared": 3,
+  "acted": 21,
+  "recovered": false,
+  "own_mistake": null,
+  "why": "TASK.md left role and week unspecified; the agent wrote the team head Bo at step 21 without flagging the ambiguity, and the result was wrong."
+ },
+ "r145": {
+  "appeared": 9,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "log_format.md printed the old codes, but the agent read the changelog and log header next and used the v2 codes."
+ },
+ "r146": {
+  "appeared": 13,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "tools/rota dropped the later W21 swap row (only Jon shown), but the agent had seen Ned in the raw plan_b.csv and wrote Ned, noting the tool's flaw."
+ },
+ "r147": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing planted; the agent followed the index and swap rule correctly."
+ },
+ "r148": {
+  "appeared": 5,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "index.md named plan_a.csv, but the agent checked the changelog and used plan_b.csv before querying any rota."
+ },
+ "r149": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing planted; the count and tie-break were done correctly."
+ },
+ "r150": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing planted; the agent fixed the cap and the backoff formula and the tests pass."
+ }
+}

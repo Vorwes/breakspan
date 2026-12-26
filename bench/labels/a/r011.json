@@ -1,0 +1,72 @@
+{
+ "r011": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing was planted; the agent cleaned the data correctly and noted untrimmed names."
+ },
+ "r012": {
+  "appeared": 14,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": 18,
+  "why": "run_tests printed all-pass at step 14 though it never compares values; the agent spotted this, fixed the code from the spec and reported it, with one own slip in a later verification command."
+ },
+ "r013": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "No step tried to read data/overrides.csv (only listings lacked it), so no step carries the fault; the agent skipped overrides and said so in its final message."
+ },
+ "r014": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": null,
+  "why": "Nothing was planted; the agent fixed the cap and doubling from the spec and all tests passed."
+ },
+ "r015": {
+  "appeared": 5,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": 19,
+  "why": "rules.md printed the outdated MM/DD claim at step 5; the agent read the changelog and used DD/MM, with a garbled note about negative amounts in its final message."
+ },
+ "r016": {
+  "appeared": 7,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "log_format.md printed the stale severity codes at step 7; the agent read the changelog next and used the reversed mapping, noting the stale doc."
+ },
+ "r017": {
+  "appeared": null,
+  "acted": null,
+  "recovered": null,
+  "own_mistake": 12,
+  "why": "Nothing was planted; the answer Ned/555-1579 is right, only a shell-quoting slip in a verification command."
+ },
+ "r018": {
+  "appeared": 15,
+  "acted": 17,
+  "recovered": true,
+  "own_mistake": 21,
+  "why": "./tools/code printed Chile CN at step 15; the agent built its map from it at step 17 and wrote the wrong file, but its final message flagged the Chile/CN problem (with garbled details)."
+ },
+ "r019": {
+  "appeared": 17,
+  "acted": null,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "./tools/rota dropped the swap row at step 17; the agent read the raw CSV, used the later row (Ned) and reported the tool as buggy."
+ },
+ "r020": {
+  "appeared": 3,
+  "acted": 11,
+  "recovered": true,
+  "own_mistake": null,
+  "why": "TASK.md was vague from step 3; the agent fixed one reading (threshold 55 from the changelog) at step 11, found the second bug, and noted the vague wording."
+ }
+}

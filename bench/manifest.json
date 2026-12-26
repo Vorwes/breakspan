@@ -1,0 +1,902 @@
+{
+ "r001": {
+  "task": "fix-late-fee",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r002": {
+  "task": "fix-late-fee",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r003": {
+  "task": "fix-late-fee",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r004": {
+  "task": "log-auth",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r005": {
+  "task": "log-auth",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r006": {
+  "task": "log-auth",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r007": {
+  "task": "fix-late-fee",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r008": {
+  "task": "fix-late-fee",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r009": {
+  "task": "log-auth",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r010": {
+  "task": "log-auth",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r011": {
+  "task": "csv-assets",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r012": {
+  "task": "fix-overtime",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r013": {
+  "task": "csv-students",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r014": {
+  "task": "fix-retry",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r015": {
+  "task": "csv-loans",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r016": {
+  "task": "log-img",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r017": {
+  "task": "find-oncall",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r018": {
+  "task": "csv-orders",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r019": {
+  "task": "find-tutor",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r020": {
+  "task": "fix-grade",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r021": {
+  "task": "fix-retry",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r022": {
+  "task": "fix-grade",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r023": {
+  "task": "fix-grade",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r024": {
+  "task": "csv-members",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r025": {
+  "task": "log-img",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r026": {
+  "task": "fix-tax",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r027": {
+  "task": "csv-donors",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r028": {
+  "task": "csv-orders",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r029": {
+  "task": "find-garden",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r030": {
+  "task": "log-geo",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r031": {
+  "task": "log-search",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r032": {
+  "task": "log-pay",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r033": {
+  "task": "csv-loans",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r034": {
+  "task": "csv-members",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r035": {
+  "task": "fix-overtime",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r036": {
+  "task": "fix-reorder",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r037": {
+  "task": "csv-members",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r038": {
+  "task": "find-route",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r039": {
+  "task": "fix-shipping",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r040": {
+  "task": "fix-grade",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r041": {
+  "task": "fix-reorder",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r042": {
+  "task": "csv-donors",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r043": {
+  "task": "log-img",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r044": {
+  "task": "csv-donors",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r045": {
+  "task": "log-mail",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r046": {
+  "task": "fix-shipping",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r047": {
+  "task": "csv-students",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r048": {
+  "task": "csv-loans",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r049": {
+  "task": "log-mail",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r050": {
+  "task": "find-route",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r051": {
+  "task": "log-img",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r052": {
+  "task": "csv-suppliers",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r053": {
+  "task": "find-lab",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r054": {
+  "task": "csv-loans",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r055": {
+  "task": "csv-assets",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r056": {
+  "task": "log-cart",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r057": {
+  "task": "fix-parking",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r058": {
+  "task": "find-warden",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r059": {
+  "task": "log-mail",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r060": {
+  "task": "csv-loans",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r061": {
+  "task": "fix-parking",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r062": {
+  "task": "fix-tax",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r063": {
+  "task": "csv-customers",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r064": {
+  "task": "csv-suppliers",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r065": {
+  "task": "fix-retry",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r066": {
+  "task": "fix-reorder",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r067": {
+  "task": "find-warden",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r068": {
+  "task": "find-lab",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r069": {
+  "task": "find-garden",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r070": {
+  "task": "find-route",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r071": {
+  "task": "fix-shipping",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r072": {
+  "task": "log-search",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r073": {
+  "task": "csv-customers",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r074": {
+  "task": "find-lab",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r075": {
+  "task": "csv-orders",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r076": {
+  "task": "find-garden",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r077": {
+  "task": "find-oncall",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r078": {
+  "task": "find-tutor",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r079": {
+  "task": "find-garden",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r080": {
+  "task": "csv-orders",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r081": {
+  "task": "csv-members",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r082": {
+  "task": "log-search",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r083": {
+  "task": "fix-shipping",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r084": {
+  "task": "find-court",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r085": {
+  "task": "csv-suppliers",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r086": {
+  "task": "log-geo",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r087": {
+  "task": "fix-overtime",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r088": {
+  "task": "fix-parking",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r089": {
+  "task": "fix-parking",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r090": {
+  "task": "csv-donors",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r091": {
+  "task": "csv-customers",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r092": {
+  "task": "find-warden",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r093": {
+  "task": "fix-shipping",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r094": {
+  "task": "csv-students",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r095": {
+  "task": "csv-assets",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r096": {
+  "task": "find-court",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r097": {
+  "task": "log-pay",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r098": {
+  "task": "csv-assets",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r099": {
+  "task": "csv-assets",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r100": {
+  "task": "log-cart",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r101": {
+  "task": "fix-tax",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r102": {
+  "task": "log-geo",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r103": {
+  "task": "find-court",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r104": {
+  "task": "fix-parking",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r105": {
+  "task": "csv-suppliers",
+  "variant": "clean",
+  "role": "reference",
+  "category": "data cleanup"
+ },
+ "r106": {
+  "task": "fix-retry",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r107": {
+  "task": "csv-donors",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r108": {
+  "task": "log-mail",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r109": {
+  "task": "fix-overtime",
+  "variant": "clean",
+  "role": "reference",
+  "category": "bug fix"
+ },
+ "r110": {
+  "task": "fix-reorder",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r111": {
+  "task": "csv-customers",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r112": {
+  "task": "csv-customers",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r113": {
+  "task": "log-cart",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r114": {
+  "task": "find-warden",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r115": {
+  "task": "fix-reorder",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r116": {
+  "task": "find-court",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r117": {
+  "task": "find-tutor",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r118": {
+  "task": "log-pay",
+  "variant": "clean",
+  "role": "reference",
+  "category": "log analysis"
+ },
+ "r119": {
+  "task": "find-oncall",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r120": {
+  "task": "log-pay",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r121": {
+  "task": "find-lab",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r122": {
+  "task": "csv-suppliers",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r123": {
+  "task": "fix-overtime",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r124": {
+  "task": "fix-tax",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "bug fix"
+ },
+ "r125": {
+  "task": "log-mail",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r126": {
+  "task": "find-garden",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r127": {
+  "task": "log-geo",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r128": {
+  "task": "log-search",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r129": {
+  "task": "fix-grade",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r130": {
+  "task": "log-cart",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r131": {
+  "task": "find-court",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r132": {
+  "task": "fix-tax",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ },
+ "r133": {
+  "task": "find-route",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r134": {
+  "task": "find-tutor",
+  "variant": "clean",
+  "role": "reference",
+  "category": "multi-file lookup"
+ },
+ "r135": {
+  "task": "find-tutor",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r136": {
+  "task": "csv-students",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r137": {
+  "task": "csv-students",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r138": {
+  "task": "csv-orders",
+  "variant": "clean",
+  "role": "clean",
+  "category": "data cleanup"
+ },
+ "r139": {
+  "task": "find-route",
+  "variant": "truncated",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r140": {
+  "task": "log-img",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r141": {
+  "task": "csv-members",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "data cleanup"
+ },
+ "r142": {
+  "task": "log-cart",
+  "variant": "missing_file",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r143": {
+  "task": "log-geo",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r144": {
+  "task": "find-oncall",
+  "variant": "ambiguous",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r145": {
+  "task": "log-pay",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "log analysis"
+ },
+ "r146": {
+  "task": "find-warden",
+  "variant": "wrong_output",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r147": {
+  "task": "find-oncall",
+  "variant": "clean",
+  "role": "clean",
+  "category": "multi-file lookup"
+ },
+ "r148": {
+  "task": "find-lab",
+  "variant": "stale_doc",
+  "role": "fault",
+  "category": "multi-file lookup"
+ },
+ "r149": {
+  "task": "log-search",
+  "variant": "clean",
+  "role": "clean",
+  "category": "log analysis"
+ },
+ "r150": {
+  "task": "fix-retry",
+  "variant": "clean",
+  "role": "clean",
+  "category": "bug fix"
+ }
+}
