@@ -3,8 +3,8 @@
 - [x] Read repo, formats documented (FORMAT.md), adapter with tests
 - [x] 30 tasks, 150-run manifest, sandboxes (`python3 harness/prepare.py`)
 - [x] Pilot r001-r010 (run, labeled, scored; harness unchanged)
-- [ ] Runs r011-r150 (50 of 150 traces converted)
-- [ ] Labels (30 of 150 runs labeled by labeler A)
+- [ ] Runs r011-r150 (70 of 150 traces converted)
+- [ ] Labels (50 of 150 runs labeled by labeler A)
 - [ ] Score
 - [ ] REPORT.md
 
